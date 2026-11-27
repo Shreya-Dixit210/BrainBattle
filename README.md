@@ -74,4 +74,3 @@ These are Java serialized data files, not ordinary text documents. View them fro
 
 - The host and joining players must normally be on the same local network.
 - `127.0.0.1` means the current computer only. Joining players must enter the host computer's LAN IPv4 address.
-- The application is not yet packaged as a Windows installer. Installer creation is the remaining Phase 4 task.
